@@ -15,12 +15,6 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 sns.set_style("darkgrid")
 
-
-# ### Requirements:
-# - Result files in the following directories
-# - file_to_readable.pkl
-# - in fuzzyanon have a folder: "res_del_fuzzy"
-
 repeat_comm = 20
 top_k = 100
 
