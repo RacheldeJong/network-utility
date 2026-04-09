@@ -1,0 +1,6 @@
+python-igraph
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
